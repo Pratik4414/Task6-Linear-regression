@@ -1,1 +1,26 @@
-# Task6-Linear-regression
+# Linear Regression – House Price Prediction
+
+## Objective
+To build a Linear Regression model to predict house prices using California Housing dataset.
+
+## Tools Used
+- Python
+- Pandas, NumPy
+- Scikit-learn
+- Matplotlib
+
+## Steps Performed
+1. Loaded California Housing dataset
+2. Performed data inspection
+3. Split data into train and test
+4. Trained Linear Regression model
+5. Evaluated using MAE and RMSE
+6. Visualized Actual vs Predicted values
+7. Interpreted feature coefficients
+
+## Results
+- MAE: <paste value>
+- RMSE: <paste value>
+
+## Outcome
+Built a complete regression model and understood evaluation metrics and interpretation.
