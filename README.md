@@ -19,8 +19,12 @@ To build a Linear Regression model to predict house prices using California Hous
 7. Interpreted feature coefficients
 
 ## Results
-- MAE: <paste value>
-- RMSE: <paste value>
+- MAE: `0.5332`
+- RMSE: `0.7456`
 
 ## Outcome
 Built a complete regression model and understood evaluation metrics and interpretation.
+
+## Context
+- Recorded metrics above match the executed output stored in `house_prices_lr.ipynb` (scikit-learn California Housing dataset).
+- Completed as part of the Elevate Labs AI & ML Internship (guided learning assignment).
